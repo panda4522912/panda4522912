@@ -1,7 +1,6 @@
 - 👋 Hi, I’m @panda4522912
 - 👀 I’m interested in fine arts & codding
 - 🌱 I’m currently learning Python
-- 📫 Reach me via Instagram @i.am.pandax_x
 
 <!---
 panda4522912/panda4522912 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
